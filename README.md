@@ -1,6 +1,6 @@
 # 📊 Marketing Dashboard — Retail Sales Campaign Analysis
 
-**Live Dashboard:** [https://ultimate-customer-churn-analysis-dashboard-iki.streamlit.app](https://ultimate-customer-churn-analysis-dashboard-iki.streamlit.app)
+**Live Dashboard:** [https://marketing-dashboard-campaign-analysis-iki.streamlit.app](https://marketing-dashboard-campaign-analysis-iki.streamlit.app)
 
 An interactive, multi-tab analytics dashboard built for exploring and understanding marketing campaign performance across companies, channels, audiences, and time. Designed for marketing analysts and decision-makers who need a comprehensive view of campaign effectiveness without digging into raw data.
 

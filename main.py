@@ -135,7 +135,7 @@ with col1:
     st.markdown(f"""
     <div class="kpi-card">
         <div class="kpi-label">🎯 Total Campaigns</div>
-        <div class="kpi-value">${kpis['total_campaigns']:,}</div>
+        <div class="kpi-value">{kpis['total_campaigns']:,}</div>
     </div>
     """, unsafe_allow_html=True)
 
